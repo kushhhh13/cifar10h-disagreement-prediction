@@ -1,0 +1,36 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+
+# macOS
+.DS_Store
+.AppleDouble
+
+# Model checkpoints (large binary files — share via Google Drive or Hugging Face)
+outputs/checkpoints/*.pt
+
+# Training history JSONs (optional: remove this line to track them)
+# outputs/checkpoints/*.json
+
+# CIFAR-10 raw download (torchvision re-downloads automatically)
+data/cifar10/
+
+# Virtual environment artifacts
+*.pth
+pip-log.txt
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+Thumbs.db

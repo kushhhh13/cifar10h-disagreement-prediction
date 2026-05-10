@@ -1,0 +1,146 @@
+{
+  "run_name": "ft_kl",
+  "corruptions": {
+    "gaussian_noise": [
+      {
+        "severity": 0,
+        "mean_pred_entropy_bits": 0.47304916291967786,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 0.23321408033370972,
+        "jsd_mean": 0.053501833230257034,
+        "cos_mean": 0.9347917437553406,
+        "modal_top1": 0.9109554777388694
+      },
+      {
+        "severity": 1,
+        "mean_pred_entropy_bits": 1.0759950594922136,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 0.9828610420227051,
+        "jsd_mean": 0.20563095808029175,
+        "cos_mean": 0.7104375958442688,
+        "modal_top1": 0.6513256628314157
+      },
+      {
+        "severity": 2,
+        "mean_pred_entropy_bits": 1.170629398419839,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 3.220033884048462,
+        "jsd_mean": 0.4775324761867523,
+        "cos_mean": 0.2751399576663971,
+        "modal_top1": 0.21210605302651325
+      },
+      {
+        "severity": 3,
+        "mean_pred_entropy_bits": 1.0949124335472973,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 4.094452381134033,
+        "jsd_mean": 0.5445588827133179,
+        "cos_mean": 0.17741116881370544,
+        "modal_top1": 0.13056528264132067
+      },
+      {
+        "severity": 4,
+        "mean_pred_entropy_bits": 0.86240250686922,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 4.899169445037842,
+        "jsd_mean": 0.5709571242332458,
+        "cos_mean": 0.14824245870113373,
+        "modal_top1": 0.11505752876438219
+      }
+    ],
+    "gaussian_blur": [
+      {
+        "severity": 0,
+        "mean_pred_entropy_bits": 0.47304916291967786,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 0.23321408033370972,
+        "jsd_mean": 0.053501833230257034,
+        "cos_mean": 0.9347917437553406,
+        "modal_top1": 0.9109554777388694
+      },
+      {
+        "severity": 1,
+        "mean_pred_entropy_bits": 0.563466221408057,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 0.281218945980072,
+        "jsd_mean": 0.06559554487466812,
+        "cos_mean": 0.919012725353241,
+        "modal_top1": 0.8914457228614308
+      },
+      {
+        "severity": 2,
+        "mean_pred_entropy_bits": 1.4989521549916978,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 2.046858310699463,
+        "jsd_mean": 0.3639581501483917,
+        "cos_mean": 0.4632722735404968,
+        "modal_top1": 0.3791895947973987
+      },
+      {
+        "severity": 3,
+        "mean_pred_entropy_bits": 1.878362832739546,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 2.7121613025665283,
+        "jsd_mean": 0.4564433991909027,
+        "cos_mean": 0.32201701402664185,
+        "modal_top1": 0.22461230615307654
+      },
+      {
+        "severity": 4,
+        "mean_pred_entropy_bits": 2.1079801041604416,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 2.6537559032440186,
+        "jsd_mean": 0.4717099070549011,
+        "cos_mean": 0.3008575141429901,
+        "modal_top1": 0.19609804902451225
+      }
+    ],
+    "contrast": [
+      {
+        "severity": 0,
+        "mean_pred_entropy_bits": 0.47304916291967786,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 0.23321408033370972,
+        "jsd_mean": 0.053501833230257034,
+        "cos_mean": 0.9347917437553406,
+        "modal_top1": 0.9109554777388694
+      },
+      {
+        "severity": 1,
+        "mean_pred_entropy_bits": 0.5005910260430346,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 0.24164293706417084,
+        "jsd_mean": 0.055980902165174484,
+        "cos_mean": 0.9327283501625061,
+        "modal_top1": 0.9114557278639319
+      },
+      {
+        "severity": 2,
+        "mean_pred_entropy_bits": 0.6463930042415567,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 0.31787317991256714,
+        "jsd_mean": 0.07637560367584229,
+        "cos_mean": 0.9060239195823669,
+        "modal_top1": 0.8804402201100551
+      },
+      {
+        "severity": 3,
+        "mean_pred_entropy_bits": 1.0390864573422498,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 0.6170340776443481,
+        "jsd_mean": 0.1467452496290207,
+        "cos_mean": 0.8067004680633545,
+        "modal_top1": 0.7553776888444222
+      },
+      {
+        "severity": 4,
+        "mean_pred_entropy_bits": 1.8206453840316206,
+        "mean_true_entropy_bits": 0.2195552501922093,
+        "kl_mean": 1.7648029327392578,
+        "jsd_mean": 0.3558712899684906,
+        "cos_mean": 0.4896041750907898,
+        "modal_top1": 0.3876938469234617
+      }
+    ]
+  }
+}
